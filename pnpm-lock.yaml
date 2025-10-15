@@ -14,7 +14,16 @@ importers:
       '@slidev/theme-default':
         specifier: latest
         version: 0.25.0
+      vue:
+        specifier: ^3.4.0
+        version: 3.5.22(typescript@5.9.3)
+      vue-router:
+        specifier: ^4.2.0
+        version: 4.6.0(vue@3.5.22(typescript@5.9.3))
     devDependencies:
+      '@vitejs/plugin-vue':
+        specifier: ^5.0.0
+        version: 5.2.4(vite@5.4.20(@types/node@18.19.130))(vue@3.5.22(typescript@5.9.3))
       chokidar:
         specifier: ^3.5.3
         version: 3.6.0

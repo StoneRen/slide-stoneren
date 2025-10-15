@@ -1,0 +1,24 @@
+[
+  {
+    "name": "mao",
+    "title": "毛泽东思想",
+    "description": "毛泽东思想相关演示文稿",
+    "author": "stoneren",
+    "tags": [
+      "历史",
+      "思想"
+    ],
+    "createdAt": "2024-01-01"
+  },
+  {
+    "name": "niu",
+    "title": "牛顿力学",
+    "description": "牛顿力学基础知识演示",
+    "author": "stoneren",
+    "tags": [
+      "物理",
+      "科学"
+    ],
+    "createdAt": "2024-01-02"
+  }
+]
